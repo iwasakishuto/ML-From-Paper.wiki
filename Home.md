@@ -11,3 +11,6 @@ Welcome to the ML-From-Paper wiki!
 
 ## Overview
 ```
+
+## How to use LaTeX?
+copy LaTeX to [CODECOGS](https://www.codecogs.com/latex/eqneditor.php) to get img url.
